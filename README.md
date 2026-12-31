@@ -17,7 +17,7 @@ NotDefteri, öğrencilerin derslerini ve değerlendirme notlarını (sınav, öd
 - Örnek veri yükleme
 
 ## Ekip Üyeleri
-- **Taha Yenen** — 453723123
+- **Taha Yenen** — 453723
 
 ## Kullanılan Teknolojiler
 - C++20 (`-Wall -Wextra -pedantic` / MSVC `/W4`)
