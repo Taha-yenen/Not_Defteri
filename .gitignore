@@ -1,0 +1,20 @@
+# Derleme klasörleri
+build/
+build-*/
+cmake-build-*/
+out/
+
+# IDE dosyaları
+.idea/
+.vscode/
+.vs/
+*.sln
+*.vcxproj*
+
+# Geçici ve sistem dosyaları
+*.o
+*.obj
+*.exe
+*.out
+.DS_Store
+Thumbs.db
