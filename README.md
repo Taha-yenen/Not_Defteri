@@ -77,5 +77,4 @@ ctest --test-dir build -C Debug --output-on-failure
 ## Örnek Veri
 Menüden **7 (Örnek veri yükle)** ve ardından **5 (Karne göster)** seçilip `453723123` girildiğinde **Taha Yenen** için örnek karne ve GANO çıktısı görüntülenir.
 
-## Demo Videosu
-- Bağlantı: `[Demo videosu bağlantısını buraya ekleyin]`
+
