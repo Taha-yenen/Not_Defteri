@@ -16,7 +16,7 @@ NotDefteri, öğrencilerin derslerini ve değerlendirme notlarını (sınav, öd
 - Karne gösterme ve ders raporu (ortalama, en yüksek, en düşük)
 - Örnek veri yükleme
 
-## Ekip Üyeleri
+## Ekip 
 - **Taha Yenen** — 453723
 
 ## Kullanılan Teknolojiler
